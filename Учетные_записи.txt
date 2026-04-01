@@ -1,0 +1,11 @@
+Учётные записи SimpleMessenger
+
+Формат: логин / пароль
+
+admin / admin
+ivan.petrov / 123
+maria.smirnova / 123
+oleg.kuznetsov / 123
+elena.volkova / 123
+
+
